@@ -7,7 +7,7 @@
 [Rule]
 DOMAIN-SUFFIX,edward666.xyz,DIRECT
 DOMAIN-KEYWORD,paypal,DIRECT
-IP-CIDR,194.221.250.50/32,REJECT-DROP,no-resolve
+# IP-CIDR,194.221.250.50/32,REJECT-DROP,no-resolve
 
 # 新浪财经 *.sina.com.cn, *.sina.cn
 DOMAIN,sax.sina.com.cn,REJECT
