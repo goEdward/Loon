@@ -39,10 +39,6 @@ DOMAIN-SUFFIX,adimg.mobile.sina.cn,REJECT
 ^https?:\/\/ad\.cj\.sina\.cn\/(osa\/adpreload|fax\/impress) reject-200
 
 [Script]
-# 开屏广告 //*.uve.weibo.com
-http-response ^https:\/\/bootpreload\.uve\.weibo\.com\/v[12]\/ad\/preload script-path=https://rucu6.pages.dev/Scripts/weibo.js, requires-body=true, timeout=20, tag=移除开屏广告 preload
-http-response ^https:\/\/sdkapp\.uve\.weibo\.com\/interface\/sdk\/sdkad\.php script-path=https://rucu6.pages.dev/Scripts/weibo.js, requires-body=true, timeout=20, tag=移除开屏广告 sdkad
-http-response ^https:\/\/wbapp\.uve\.weibo\.com\/(?:preload\/get_ad|wbapplua\/wbpullad\.lua) script-path=https://rucu6.pages.dev/Scripts/weibo.js, requires-body=true, timeout=20, tag=移除开屏广告 wbapplua
 
 [MITM]
 hostname = jad-api.jin10.com, ap.dongqiudi.com, ap.dongdianqiu.com, ad.cj.sina.cn, api.douban.com, img3.doubanio.com, qnmob3.doubanio.com
