@@ -25,8 +25,8 @@ DOMAIN-SUFFIX,adimg.mobile.sina.cn,REJECT
 
 [Rewrite]
 # 豆瓣 //api.douban.com, img3.doubanio.com, qnmob3.doubanio.com
-^https:\/\/api\.douban\.com\/v2\/app_ads\/splash\w+ reject-dict
-^https:\/\/(?:img|qnmob)3\.doubanio\.com\/view\/dale-online\/dale_ad\/public\/\w+ reject-dict
+# ^https:\/\/api\.douban\.com\/v2\/app_ads\/splash\w+ reject-dict
+# ^https:\/\/(?:img|qnmob)3\.doubanio\.com\/view\/dale-online\/dale_ad\/public\/\w+ reject-dict
 
 # 懂球帝 ap.dongqiudi.com,ap.dongdianqiu.com
 ^https?:\/\/ap\.dongqiudi\.com\/plat\/v reject-dict
@@ -41,4 +41,4 @@ DOMAIN-SUFFIX,adimg.mobile.sina.cn,REJECT
 [Script]
 
 [MITM]
-hostname = jad-api.jin10.com, ap.dongqiudi.com, ap.dongdianqiu.com, ad.cj.sina.cn, api.douban.com, img3.doubanio.com, qnmob3.doubanio.com
+hostname = jad-api.jin10.com, ap.dongqiudi.com, ap.dongdianqiu.com, ad.cj.sina.cn
