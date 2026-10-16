@@ -38,7 +38,10 @@ DOMAIN-SUFFIX,adimg.mobile.sina.cn,REJECT
 # 新浪财经 ad.cj.sina.cn
 ^https?:\/\/ad\.cj\.sina\.cn\/(osa\/adpreload|fax\/impress) reject-200
 
+^https?:\/\/(www.)?(g|google)\.cn https://www.google.com 307
+^https?:\/\/(ditu|maps).google\.cn https://maps.google.com 307
+
 [Script]
 
 [MITM]
-hostname = jad-api.jin10.com, ap.dongqiudi.com, ap.dongdianqiu.com, ad.cj.sina.cn
+hostname = jad-api.jin10.com, ap.dongqiudi.com, ap.dongdianqiu.com, ad.cj.sina.cn, *.google.cn, *.g.cn
