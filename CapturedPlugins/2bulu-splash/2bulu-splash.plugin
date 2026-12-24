@@ -4,7 +4,7 @@
 #!tag = 去广告
 
 [Script]
-http-response ^https:\/\/helper\.2bulu\.com\/(?:getSplash|adConfig\/get)(?:\?|$) script-path=https://raw.githubusercontent.com/goEdward/Loon/main/Scripts/2bulu-splash.js, requires-body=true, tag=两步路开屏补丁
+http-response ^https:\/\/helper\.2bulu\.com\/(?:getSplash|adConfig\/get)(?:\?|$) script-path=https://raw.githubusercontent.com/goEdward/Loon/main/CapturedPlugins/2bulu-splash/2bulu-splash.js, requires-body=true, tag=两步路开屏补丁
 
 [MitM]
 hostname = helper.2bulu.com
