@@ -1,0 +1,10 @@
+#!name = 招商银行开屏去广告
+#!desc = 拦截招商银行开屏广告配置接口。
+#!tag = 去广告
+#!icon = https://raw.githubusercontent.com/goEdward/Loon/main/CapturedPlugins/china-merchants-bank/icon.png
+
+[Rewrite]
+^https?:\/\/webappcfg\.paas\.cmbchina\.com\/v\d\/func\/getmarketconfig url reject-200
+
+[MitM]
+hostname = webappcfg.paas.cmbchina.com
