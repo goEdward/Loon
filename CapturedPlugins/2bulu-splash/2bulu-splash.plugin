@@ -2,6 +2,7 @@
 #!desc = 清空两步路开屏广告列表，并关闭冷启动和热启动开屏投放。
 #!openUrl = https://apps.apple.com/app/id646277024
 #!tag = 去广告
+#!icon = https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f9/c9/a5/f9c9a500-5069-d3b4-cd37-fbc9791699db/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.jpg
 
 [Script]
 http-response ^https:\/\/helper\.2bulu\.com\/(?:getSplash|adConfig\/get)(?:\?|$) script-path=https://raw.githubusercontent.com/goEdward/Loon/main/CapturedPlugins/2bulu-splash/2bulu-splash.js, requires-body=true, tag=两步路开屏补丁
