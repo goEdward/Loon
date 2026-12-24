@@ -1,0 +1,11 @@
+#!name = 豆瓣开屏去广告
+#!desc = 清除豆瓣开屏展示、竞价和预加载接口中的广告内容。
+#!openUrl = https://apps.apple.com/cn/app/id907002334
+#!tag = 去广告
+#!icon = https://raw.githubusercontent.com/goEdward/Loon/main/CapturedPlugins/douban-splash/icon.jpg
+
+[Script]
+http-response ^https:\/\/api\.douban\.com\/v2\/app_ads\/splash_(?:show|preload|bid)(?:\?|$) script-path=https://raw.githubusercontent.com/goEdward/Loon/main/CapturedPlugins/douban-splash/douban-splash.js, requires-body=true, tag=豆瓣开屏补丁
+
+[MitM]
+hostname = api.douban.com
