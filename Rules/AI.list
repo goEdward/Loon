@@ -1,0 +1,20 @@
+# Muse web and cloud VM
+DOMAIN,muse.ai
+DOMAIN,api.muse.ai
+DOMAIN,applink.muse.ai
+DOMAIN,s.metaaiusercontent.com
+DOMAIN,scontent.metaaiusercontent.com
+DOMAIN,s.ecto1usercontent.com
+DOMAIN-SUFFIX,metaaivm.com
+
+# Muse Code and Meta sign-in
+DOMAIN,dev.meta.ai
+DOMAIN,api.meta.ai
+DOMAIN,auth.meta.com
+DOMAIN,lookaside.facebook.com
+
+# Grok, Copilot and OpenRouter
+DOMAIN-SUFFIX,assets.grok.com
+DOMAIN-SUFFIX,grok.com
+DOMAIN-KEYWORD,copilot
+DOMAIN-SUFFIX,openrouter.ai
