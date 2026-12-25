@@ -4,6 +4,10 @@
 #!tag = 去广告
 #!icon = https://raw.githubusercontent.com/goEdward/Loon/main/CapturedPlugins/douban-splash/icon.jpg
 
+# 规则来源：本仓库抓包整理，无已确认的第三方上游插件。
+# 首次发布提交：https://github.com/goEdward/Loon/commit/0efc2dfe8c6634393c7fda215e7e931e99351ee3
+# 本插件历史：https://github.com/goEdward/Loon/commits/main/CapturedPlugins/douban-splash/douban-splash.plugin
+
 [Script]
 http-response ^https:\/\/api\.douban\.com\/v2\/app_ads\/splash_(?:show|preload|bid)(?:\?|$) script-path=https://raw.githubusercontent.com/goEdward/Loon/main/CapturedPlugins/douban-splash/douban-splash.js, requires-body=true, tag=豆瓣开屏补丁
 

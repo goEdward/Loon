@@ -3,6 +3,11 @@
 #!tag = 去广告
 #!icon = https://raw.githubusercontent.com/goEdward/Loon/main/CapturedPlugins/china-merchants-bank/icon.png
 
+# 规则来源：本仓库发布的独立规则，无已确认的第三方上游插件。
+# 首次发布提交：https://github.com/goEdward/Loon/commit/5a06560c44728fc186cb7ec803ba0e9d36f4409a
+# 本插件历史：https://github.com/goEdward/Loon/commits/main/CapturedPlugins/china-merchants-bank/china-merchants-bank.plugin
+# 本仓库相关规则（含同一接口）：https://github.com/goEdward/Loon/blob/main/Plugins/MyloonADs
+
 [Rewrite]
 ^https?:\/\/webappcfg\.paas\.cmbchina\.com\/v\d\/func\/getmarketconfig url reject-200
 

@@ -7,6 +7,13 @@
 #!date = 2026-12-17
 #!tag = 去广告
 
+# 上游项目：https://github.com/Hey-sayiwanna/Surge-Modules
+# 上游插件（跟踪更新）：https://github.com/Hey-sayiwanna/Surge-Modules/blob/main/JDPure.plugin
+# 上游文件历史：https://github.com/Hey-sayiwanna/Surge-Modules/commits/main/JDPure.plugin
+# 上游对照版本：https://github.com/Hey-sayiwanna/Surge-Modules/blob/659e2b6bf14b229a54bdb20324551f2eec9b8eec/JDPure.plugin
+# 上游脚本（对照版本）：https://github.com/Hey-sayiwanna/Surge-Modules/blob/659e2b6bf14b229a54bdb20324551f2eec9b8eec/JD/JDPure.v23.js
+# 检查更新时打开最新插件，并核对它当前引用的脚本和图标。
+
 [Argument]
 top_keep_tejia = switch,true,tag=首页顶栏保留「特价」,desc=关闭后移除首页顶栏「特价」标签页（京东「我的 → 设置 → 去广告设置」里保存的设置优先）
 top_keep_new = switch,false,tag=首页顶栏保留「新品」,desc=开启后在首页顶栏加上「新品」标签页

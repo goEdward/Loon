@@ -7,6 +7,14 @@
 #!date = 2026-12-17
 #!tag = 去广告
 
+# 上游项目：https://github.com/Hey-sayiwanna/Surge-Modules
+# 上游插件（跟踪更新）：https://github.com/Hey-sayiwanna/Surge-Modules/blob/main/TaobaoFlash/TaobaoFlashPure.plugin
+# 上游文件历史：https://github.com/Hey-sayiwanna/Surge-Modules/commits/main/TaobaoFlash/TaobaoFlashPure.plugin
+# 上游对照版本：https://github.com/Hey-sayiwanna/Surge-Modules/blob/659e2b6bf14b229a54bdb20324551f2eec9b8eec/TaobaoFlash/TaobaoFlashPure.plugin
+# 上游脚本（对照版本）：https://github.com/Hey-sayiwanna/Surge-Modules/blob/659e2b6bf14b229a54bdb20324551f2eec9b8eec/TaobaoFlash/TaobaoFlashPure.v24.js
+# 上游图标（对照版本）：https://github.com/Hey-sayiwanna/Surge-Modules/blob/659e2b6bf14b229a54bdb20324551f2eec9b8eec/TaobaoFlash/icon.png
+# 检查更新时打开最新插件，并核对它当前引用的脚本和图标。
+
 [Rule]
 # v22：拒绝一律用 REJECT-NO-DROP：普通 REJECT 被频繁命中会被 Loon 自动升级成 REJECT-DROP，App 拿不到回应只能干等超时（amdc.m.ele.me 实测一次卡 5.39 秒）
 # 私有长连接与 QUIC：逼核心网关走 HTTPS

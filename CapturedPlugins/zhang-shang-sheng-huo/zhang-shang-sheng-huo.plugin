@@ -2,13 +2,17 @@
 #!desc=某些APP要清除缓存或者重新安装拦截广告才会生效！
 #!author=奶思
 #!homepage=https://github.com/fmz200/wool_scripts
-# Source icon copied from fmz200/wool_scripts/icons/apps/ZhangShangShengHuo.png
 #!icon=https://raw.githubusercontent.com/goEdward/Loon/main/CapturedPlugins/zhang-shang-sheng-huo/icon.png
 #!raw-url=https://raw.githubusercontent.com/goEdward/Loon/main/CapturedPlugins/zhang-shang-sheng-huo/zhang-shang-sheng-huo.plugin
-# Source plugin: https://github.com/fmz200/wool_scripts/blob/main/Loon/plugin/split/partZ/ZhangShangShengHuo.lpx
 #!date=2026-11-11 21:17:23
 #############################################
 
+# 上游项目：https://github.com/fmz200/wool_scripts
+# 上游插件（跟踪更新）：https://github.com/fmz200/wool_scripts/blob/main/Loon/plugin/split/partZ/ZhangShangShengHuo.lpx
+# 上游文件历史：https://github.com/fmz200/wool_scripts/commits/main/Loon/plugin/split/partZ/ZhangShangShengHuo.lpx
+# 上游对照版本：https://github.com/fmz200/wool_scripts/blob/0cf9c3c5167584d3a4103acc715d7d17963e7abb/Loon/plugin/split/partZ/ZhangShangShengHuo.lpx
+# 上游图标（对照版本）：https://github.com/fmz200/wool_scripts/blob/0cf9c3c5167584d3a4103acc715d7d17963e7abb/icons/apps/ZhangShangShengHuo.png
+# 检查更新时打开最新插件，并核对它当前引用的脚本和图标。
 
 [Rewrite]
 # 开屏广告

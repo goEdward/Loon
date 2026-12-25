@@ -4,6 +4,10 @@
 #!tag = 去广告
 #!icon = https://raw.githubusercontent.com/goEdward/Loon/refs/heads/main/CapturedPlugins/2bulu-splash/icon.jpg
 
+# 规则来源：本仓库抓包整理，无已确认的第三方上游插件。
+# 首次发布提交：https://github.com/goEdward/Loon/commit/f451a869a2ef22c9442a74a3762458d5caa78559
+# 本插件历史：https://github.com/goEdward/Loon/commits/main/CapturedPlugins/2bulu-splash/2bulu-splash.plugin
+
 [Script]
 http-response ^https:\/\/helper\.2bulu\.com\/(?:getSplash|adConfig\/get)(?:\?|$) script-path=https://raw.githubusercontent.com/goEdward/Loon/main/CapturedPlugins/2bulu-splash/2bulu-splash.js, requires-body=true, tag=两步路开屏补丁
 
