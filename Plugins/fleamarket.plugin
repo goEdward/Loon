@@ -1,0 +1,83 @@
+#!name=闲鱼去广告(轻量版)
+#!desc=只保留开屏及低开销拦截规则，移除信息流jq过滤以保性能
+#!openUrl=https://apps.apple.com/app/id510909506
+#!author=可莉🅥[http://10.0.0.5:3100/isous/ProxyResource/src/branch/main/README.md]
+#!tag=去广告
+#!system=
+#!system_version=
+#!loon_version=3.5.1(998)
+#!homepage=https://hub.kelee.one
+#!icon=https://hub.kelee.one/icons/app/FleaMarket.png
+#!date=2026-10-02 13:57:49
+
+# ===== 来源与同步说明 =====
+# 上游来源: Kelee 插件库 https://kelee.one/Tool/Loon/Lpx/FleaMarket_remove_ads.lpx
+# 镜像核对: https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/FleaMarket_remove_ads.lpx
+# 上游版本日期: 2026-10-02 13:57:49 (#!date 字段)
+# 本地修改: 2027-01-02 轻量化。保留 reject/reject_dict/delete/replace 等低开销规则;
+#   删除全部 response.json.jq / jq_file 信息流过滤规则 (共15条)。
+#   原因: Loon jq 对大响应全量遍历+正则耗时数秒至数十秒, 导致首页刷新超时 (酷安实测)。
+# 同步方法: 上游更新后对比新版规则, 只同步非 jq 规则的新增/变更; jq 规则默认不引入,
+#   除非响应小且规则简单。同步后更新本说明的上游版本日期。
+# =========================
+
+[Rewrite]
+# 开屏广告
+request if ${url} ~= /^https:\/\/acs\.m\.goofish\.com\/gw\/mtop\.taobao\.idlecommerce\.splash\.ads\//i then reject_dict(200)
+
+# 首页 - 顶部横幅小部件、顶部 - 推荐 - 信息流广告
+
+# 首页 - 顶部横幅小部件
+
+# 首页 - 新版首页顶部小部件
+
+# 首页 - 左上角签到、右下角悬浮广告、底栏动态发布球、底栏同城标签红点
+request if ${url} ~= /^https:\/\/acs\.m\.goofish\.com\/gw\/mtop\.taobao\.idle\.user\.strategy\.list\//i then reject_dict(200)
+
+# 首页 - 关注列表推荐
+
+# 首页 - 广场 - 信息流推广
+
+# 商品详情 - 为你推荐
+request if ${url} ~= /^https:\/\/acs\.m\.goofish\.com\/gw\/mtop\.taobao\.idle\.item\.recommend\.list\//i then reject_dict(200)
+
+# 顶部 - 新发 - 信息流广告
+
+# 本地 - 右上角附近提示
+request if ${url} ~= /^https:\/\/acs\.m\.goofish\.com\/gw\/mtop\.taobao\.idle\.local\.near\.by\.corner\.info\//i then reject_dict(200)
+
+# 本地 - 广告横幅、附近优惠
+
+# 本地 - 广告横幅、附近优惠（新版）
+
+# 本地 - 信息流广告
+
+# 我的页面 - 顶部提示、卡片推广、横幅广告、服务入口精简
+
+# 我的页面 - 商品推广
+request if ${url} ~= /^https:\/\/acs\.m\.goofish\.com\/gw\/mtop\.taobao\.idle\.item\.buy\.feeds\//i then reject_dict(200)
+
+# 搜索填充词
+request if ${url} ~= /^https:\/\/acs\.m\.goofish\.com\/gw\/mtop\.taobao\.idlemtopsearch\.search\.shade\//i then reject_dict(200)
+
+# 首页 - 顶部标签
+
+# 首页 - 集市 - 顶部区域
+response if ${url} ~= /^https:\/\/acs\.m\.goofish\.com\/gw\/mtop\.taobao\.idlehome\.magic\.home\.page\.list\//i then response.json.delete("data.topList")
+
+# 搜索结果广告
+
+# 搜索结果红包
+response if ${url} ~= /^https:\/\/g-acs\.m\.goofish\.com\/gw\/mtop\.taobao\.idlemtopsearch\.search\//i then response.json.delete("data.resultPrefixBar")
+
+# 搜索页面 - 闲鱼行情热点
+
+# 搜索页面 - 搜索词推广
+
+# 消息 - 可能感兴趣的人
+request if ${url} ~= /^https:\/\/acs\.m\.goofish\.com\/gw\/mtop\.taobao\.idle\.playboy\.recommend\//i then reject_dict(200)
+
+# 订单 - 订单详情
+
+[MitM]
+hostname=acs.m.goofish.com, g-acs.m.goofish.com

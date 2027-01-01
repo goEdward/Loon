@@ -6,6 +6,17 @@
 #!homepage=https://hub.kelee.one
 #!icon=https://hub.kelee.one/icons/app/CoolApk.png
 
+# ===== 来源与同步说明 =====
+# 上游来源: Kelee 插件库 https://kelee.one/Tool/Loon/Lpx/CoolApk_remove_ads.lpx
+#   原作者 RuCu6 / Kelee, 上游版本日期 2026-10-02 13:57:49 (#!date 字段)
+# 镜像核对: https://raw.githubusercontent.com/fkingikelee/fkikelee/main/lpx/CoolApk_remove_ads.lpx
+# 本地修改: 2027-01-01 轻量化。保留 main/init 开屏过滤与热搜拦截;
+#   删除 indexV8/dataList/feed detail/replyList 等信息流 jq 过滤规则。
+#   原因: 新版酷安响应变大 (65KB+), Loon jq 处理耗时 3-36 秒导致首页/数码页刷新超时, 实测确认。
+# 同步方法: 上游更新后对比新版规则, 只同步非 jq 规则与 init 规则变更; 信息流 jq 规则默认不引入。
+#   同步后更新本说明的上游版本日期。
+# =========================
+
 [Rewrite]
 request if ${url} ~= /^https:\/\/api\.coolapk\.com\/v6\/search\?.*type=hotSearch/i then reject_dict(200)
 
