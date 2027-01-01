@@ -1,0 +1,15 @@
+#!name=酷安去广告(轻量版)
+#!desc=只保留开屏/初始化过滤和热搜拦截；信息流jq过滤在新版酷安大响应下超时导致首页/数码页刷不出，故移除
+#!openUrl=https://apps.apple.com/app/id1422581869
+#!author=RuCu6, Kelee, patched
+#!tag=去广告
+#!homepage=https://hub.kelee.one
+#!icon=https://hub.kelee.one/icons/app/CoolApk.png
+
+[Rewrite]
+request if ${url} ~= /^https:\/\/api\.coolapk\.com\/v6\/search\?.*type=hotSearch/i then reject_dict(200)
+
+response if ${url} ~= /^https:\/\/api\.coolapk\.com\/v6\/main\/init/i then response.json.jq(".data |= map(.entityId? as $id | select(([944,945,6390] | index($id)) == null) | if .entityId == 20131 then .entities |= map(select(.title != \"酷品\")) else . end)")
+
+[MitM]
+hostname=api.coolapk.com
